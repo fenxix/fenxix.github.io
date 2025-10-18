@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Сайт с меню</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #f0f2f5;
+    }
+    header {
+      background: #333;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { font-size: 22px; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      transition: 0.3s;
+    }
+    nav a:hover { color: #FFD166; }
+    section {
+      padding: 60px;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 36px;
+      color: #333;
+    }
+    section p {
+      color: #555;
+      max-width: 600px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+    footer {
+      text-align: center;
+      background: #333;
+      color: white;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Сайт с меню</h1>
+    <nav>
+      <a href="#home">Главная</a>
+      <a href="#about">О сайте</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Главная</h2>
+    <p>Это простой сайт с меню навигации. Здесь можно переключаться между разделами без перезагрузки страницы.</p>
+  </section>
+
+  <section id="about">
+    <h2>О сайте</h2>
+    <p>Я сделал этот сайт, чтобы потренироваться с навигацией, якорями и оформлением шапки сайта.</p>
+  </section>
+
+  <section id="contacts">
+    <h2>Контакты</h2>
+    <p>Мой учебный проект — 2025 год.</p>
+    <a href="info.html" style="color:#FFD166;">← Назад к проектам</a>
+  </section>
+
+  <footer>© 2025 Учебный проект</footer>
+</body>
+</html>
